@@ -1,16 +1,76 @@
-# React + Vite
+# 📦 Stock Control React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📊 Aplicação web de **controle de estoque** desenvolvida com **React.js**.  
+Permite gerenciar produtos, acompanhar quantidades, atualizar valores e monitorar seu inventário de forma simples e intuitiva.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 Visão Geral
 
-## React Compiler
+O **Stock Control React** é um projeto frontend que simula um sistema de controle de estoque usando React.  
+Ele foi construído com foco em:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🧱 Componentização
+- 🔁 Estado dinâmico com React Hooks
+- 🛠️ Operações básicas de estoque (CRUD)
+- 🧑‍💻 Interface interativa
 
-## Expanding the ESLint configuration
+💡 Ideal como projeto de estudo/portfólio para mostrar habilidades com React e lógica de gerenciamento de dados.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Funcionalidades
+
+✅ Adicionar produtos ao estoque  
+✅ Editar informações de produtos existentes  
+✅ Remover produtos  
+✅ Atualizar quantidade disponível  
+✅ Interface simples e responsiva  
+✅ Exibição da lista de produtos com detalhes
+
+
+## 🛠️ Tecnologias
+
+Este projeto foi desenvolvido com:
+
+- **React** – Biblioteca UI declarativa
+- **JavaScript (ES6+)**
+- **CSS** – Estilização personalizada
+- **Vite** (ou Create React App, conforme estiver no projeto)
+
+---
+
+## 📁 Estrutura de Pastas (exemplo)
+
+```bash
+src/
+├── components/        # Componentes reutilizáveis
+├── pages/             # Telas / Views
+├── styles/            # Estilos globais
+├── App.jsx
+└── main.jsx
+
+🚀 Como Executar
+Siga os passos abaixo para rodar o projeto localmente:
+
+1️⃣ Clonar este repositório
+git clone https://github.com/guilhermeguerradev/stock-control-react.git
+2️⃣ Entrar na pasta
+cd stock-control-react
+3️⃣ Instalar as dependências
+npm install
+4️⃣ Rodar em modo de desenvolvimento
+npm run dev
+Abra o navegador em:
+
+http://localhost:5173
+
+📝 Autor
+Guilherme Guerra
+Desenvolvedor Frontend & estudante de Engenharia de Software
+
+🔗 GitHub: https://github.com/guilhermeguerradev
+
+📄 Licença
+Este projeto está sob a licença MIT.
+Fique à vontade para usar, adaptar e evoluir em seus estudos!
